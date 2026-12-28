@@ -1,0 +1,44 @@
+{
+  "presets": {
+    "day": {
+      "skyTop": "#2979d8",
+      "skyBot": "#bfe3ff",
+      "sunCol": "#fff4d6",
+      "sunIntensity": 2.6,
+      "sunDir": [12, 24, 14],
+      "ambCol": "#cfe4ff",
+      "ambIntensity": 0.9,
+      "fogCol": "#cbe4fc"
+    },
+    "golden": {
+      "skyTop": "#2b3a78",
+      "skyBot": "#ff9d5c",
+      "sunCol": "#ffbe6b",
+      "sunIntensity": 2.4,
+      "sunDir": [-18, 8.5, 12],
+      "ambCol": "#ffd1a6",
+      "ambIntensity": 0.85,
+      "fogCol": "#f5b07c"
+    },
+    "night": {
+      "skyTop": "#060a18",
+      "skyBot": "#14203c",
+      "sunCol": "#6d8cd4",
+      "sunIntensity": 0.65,
+      "sunDir": [-10, 14, -14],
+      "ambCol": "#2b4170",
+      "ambIntensity": 0.55,
+      "fogCol": "#0d1528"
+    },
+    "room": {
+      "skyTop": "#f5efe6",
+      "skyBot": "#e2d5c3",
+      "sunCol": "#fff3d6",
+      "sunIntensity": 1.8,
+      "sunDir": [8, 12, 6],
+      "ambCol": "#ffe8c8",
+      "ambIntensity": 0.95,
+      "fogCol": "#efe6d5"
+    }
+  }
+}

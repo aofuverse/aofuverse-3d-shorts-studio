@@ -1,0 +1,16 @@
+{
+  "expressions": {
+    "neutral":    { "eyes": "open",   "brows": "calm",    "mouth": "line",  "sweat": false, "pop": 0.0 },
+    "happy":      { "eyes": "arc",    "brows": "soft",    "mouth": "smile", "sweat": false, "pop": 0.1 },
+    "grin":       { "eyes": "bright", "brows": "up",      "mouth": "grin",  "sweat": false, "pop": 0.2 },
+    "smug":       { "eyes": "sly",    "brows": "cocky",   "mouth": "smirk", "sweat": false, "pop": 0.0 },
+    "shock":      { "eyes": "wide",   "brows": "high",    "mouth": "o",     "sweat": true,  "pop": 1.0 },
+    "panic":      { "eyes": "terror", "brows": "horror",  "mouth": "open",  "sweat": true,  "pop": 0.8 },
+    "angry":      { "eyes": "squint", "brows": "angry",   "mouth": "shout", "sweat": false, "pop": 0.3 },
+    "sad":        { "eyes": "down",   "brows": "sad",     "mouth": "frown", "sweat": false, "pop": 0.0 },
+    "suspicious": { "eyes": "half",   "brows": "skeptic", "mouth": "flat",  "sweat": false, "pop": 0.0 },
+    "wince":      { "eyes": "pinch",  "brows": "worry",   "mouth": "squig", "sweat": true,  "pop": 0.1 },
+    "wink":       { "eyes": "wink",   "brows": "up",      "mouth": "smile", "sweat": false, "pop": 0.1 },
+    "terror":     { "eyes": "wideBig","brows": "horror",  "mouth": "scream","sweat": true,  "pop": 1.0 }
+  }
+}
